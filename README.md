@@ -17,6 +17,7 @@ Instead of pooling Colab credits into one shared VM, everyone adopts a construct
 | **`03_vibe_architect_studio.ipynb`** | **For architects, designers & vibe coders (Mixtape Edition):** Gradio studio app (sketch/prompt or Instant Showcase → real MutinyBIM IFC 4.3 + SVG/PDF sheets + 360° orbit GIF + interactive 3D GLB + 3-track Mixtape A/B strip + 4-shot photoreal storyboard + Vision Critique + ☀️ Solar Dome & Sun Hours) | **L4 (24GB)** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/5hyycjb77y/mutinybim-mixer/blob/main/notebooks/03_vibe_architect_studio.ipynb) |
 | **`04_sketch_to_bim_lora.ipynb`** | **Self-supervised Sketch → BIM trainer:** Generate infinite verified `(napkin sketch, @permitzip/bim-script)` pairs across 6 topologies and train a weight-space-compatible `vision_floorplan` LoRA | **A100 (40GB / 80GB)** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/5hyycjb77y/mutinybim-mixer/blob/main/notebooks/04_sketch_to_bim_lora.ipynb) |
 | **`05_bay_door_choreography.ipynb`** | **Building science lab (BIM for Ops):** Station 9's bay door and the departing truck on one clock in a −38 °C cold snap. Runs MutinyBIM's `co-motion/1` check, pinned, and reproduces the departure's open-door area-time, usual against choreographed, with every step checked clear between samples; plots it; shows the EnergyPlus result (read, with its scope); ends with an unrun exercise, the return trip | **CPU (no GPU)** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/5hyycjb77y/mutinybim-mixer/blob/main/notebooks/05_bay_door_choreography.ipynb) |
+| **`06_pr_replay.ipynb`** | **PR replay (benchmark any upstream PR):** give it a permitzip/mutinybim PR number or commit sha; it fetches that exact code and `main`, runs the Station 9 benchmark on both (fast tier, the runner's mutation tests, the chain rebuild, and the EnergyPlus 26.1 heavy tier on Linux), shows which checks and EnergyPlus values changed, and prints a receipt of 8 lines or fewer, each figure tagged ran with its sha, ready to paste on the PR | **CPU (no GPU)** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/5hyycjb77y/mutinybim-mixer/blob/main/notebooks/06_pr_replay.ipynb) |
 
 ---
 
@@ -81,7 +82,8 @@ mutinybim-mixer/
 │   ├── 02_weight_space_mixer.ipynb   # One-click Colab weight-space mixer + SVD plots + EvoMerge + server
 │   ├── 03_vibe_architect_studio.ipynb # Mixtape Edition Studio: sketch/showcase → IFC/PDF/GLB/GIF + Solar Dome
 │   ├── 04_sketch_to_bim_lora.ipynb   # Self-supervised Napkin Sketch -> MutinyBIM multimodal LoRA trainer
-│   └── 05_bay_door_choreography.ipynb # Building science lab: Station 9 bay door + truck on one clock (CPU)
+│   ├── 05_bay_door_choreography.ipynb # Building science lab: Station 9 bay door + truck on one clock (CPU)
+│   └── 06_pr_replay.ipynb             # PR replay: the Station 9 benchmark on any upstream PR, with a paste-ready receipt (CPU)
 └── tests/
     └── test_mixer.py                 # Zero-dependency unit tests
 ```

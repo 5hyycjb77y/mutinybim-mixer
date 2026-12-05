@@ -394,6 +394,7 @@ class TestPromptsAndNotebooks(unittest.TestCase):
             "03_vibe_architect_studio.ipynb",
             "04_sketch_to_bim_lora.ipynb",
             "05_bay_door_choreography.ipynb",
+            "06_pr_replay.ipynb",
         ):
             nb_path = REPO_ROOT / "notebooks" / nb_name
             nb = json.loads(nb_path.read_text(encoding="utf-8"))
