@@ -8,7 +8,7 @@ Instead of pooling Colab credits into one shared VM, everyone adopts a construct
 
 ## One-Click Colab Notebooks
 
-> **Experimental.** The Colab badges need the GitHub repository to be published. The CPU verifier can be tested before using any GPU time. GPU availability, memory fit, and compute-unit rates are not verified; check your Colab runtime picker.
+> **Experimental.** The CPU verifier can be tested before using any GPU time. GPU availability, memory fit, and compute-unit rates are not verified; check your Colab runtime picker.
 
 | Notebook | What it does | GPU to try | Open in Colab |
 | :--- | :--- | :--- | :--- |
