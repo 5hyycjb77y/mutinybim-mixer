@@ -20,6 +20,12 @@ Instead of pooling Colab credits into one shared VM, everyone adopts a construct
 
 ---
 
+## Agent skill: Movements
+
+[`skills/movement/`](skills/movement/) is a skill for planning contribution work as **one idea, one measured score, and a short run of small PRs**, instead of one-off PRs. It drops into Claude Code or Codex, and includes MutinyBIM's Print Proof strategy as a worked example.
+
+---
+
 ## Architecture
 
 ```text
