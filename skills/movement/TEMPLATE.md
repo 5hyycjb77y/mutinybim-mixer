@@ -5,7 +5,8 @@
 **Why now:**
 - **Demand:** <what users asked for, ranked>
 - **Open issues it explains:** <#n: one line each, with status: open / your draft / someone else's PR / good-first, left for newcomers>
-- **Register threads it advances:** <thread or idea ids>
+- **Roadmap or register items it advances (if the project keeps one):** <ids>
+- **Owned by others (review, don't duplicate):** <claimed issues and open PRs, with authors>
 
 ## The score
 
@@ -15,20 +16,28 @@
 |---|---|---|
 | <kind> | <plain-language symptom> | #n |
 
-**Baseline (<date>, ran):** <numbers, with noise split from signal>. Held by a ratchet test: it may only go down.
+**Pinned commit:** `<sha>`. **Rerun:** `<commands>`
+
+**Baseline (<date>, ran):** <numbers, with noise split from signal>. Negative control: <what was broken on purpose and caught>. Not covered by the showcase: <issues, and the probes used instead>. Held by a ratchet test: it may only go down.
 
 ## The hops
 
 - **P0. <score + baseline>** (branch `<name>`). <what it gives>.
-- **P1. <hop>** (branch `<name>`, closes #n). Target: <score terms>. Seen in: <surface>.
+- **P1. <hop>** (branch `<name>`, closes #n). Changes: `<file:line>`. Target: <score terms>. Seen in: <surface>.
 - **P2. …**
 - **Pn. <the visible feature>.**
 
 ## Rules of play
 
-- **PR cap:** <the project's caps; current count>. Queue for slots: <ordered list>.
+- **PR cap (if the project has one):** <the caps; current count>. Queue for slots: <ordered list>.
 - **Left for newcomers:** <issues>.
 - **Others' PRs:** <review these instead of duplicating>.
+
+## How this movement fails
+
+1. <a way the score could lie>
+2. <a way it could collide with other work>
+3. <a way the fix could be wrong in the field>
 
 ## Prepped (update in place as hops land)
 

@@ -24,6 +24,9 @@ Look for one idea that three or more open things circle. Read, don't guess:
   explains 3–6 issues that look unrelated.
 - **The idea register / roadmap,** if the project keeps one. Name which threads
   or ideas the movement advances.
+- **Who already owns it.** Before you commit to a thread, check claimed issues
+  and open PRs, drafts included, for every issue it touches. Someone else's lane
+  gets reviewed, not duplicated, and that can reshape the whole thread.
 - **What the code already knows.** The best movements use data the system
   already has (for example, "it draws its own sheets, so it knows what every
   label should say"). That makes the check cheap and hard to argue with.
@@ -42,6 +45,16 @@ on the project's own showcase or test models.
   becomes a ticket on its own.
 - Record a **baseline** with real numbers. Split noise from signal honestly. If
   80% of hits come from two dense outliers, say so, and headline the rest.
+- **Prove the check fires.** Run a negative control: break something on
+  purpose and confirm the check catches it. A clean "0" from an unproven check
+  means nothing.
+- **Check coverage.** If the showcase model never exercises some issues in your
+  thread, add small synthetic probes for them, and say so.
+- **Split by stage.** If the check spans a pipeline (export then import, build
+  then run, server then client), sort each failure by the stage that caused it
+  before you plan hops. Different stages are often different people's lanes.
+- Record the **commit and the exact commands**, so another seat can rerun the
+  baseline.
 - Hold it with a **ratchet**: a test that fails if the count goes up. It may
   only go down.
 
@@ -53,6 +66,7 @@ turns every finding kind into a list of starter tickets for newcomers.
 List hops as P0, P1, and so on. For each, give:
 
 - the branch name and the issue it closes;
+- the code it changes, as `file:line` at the pinned commit;
 - the **target in score terms**. Example: "A-105: 13 of 13 tags placed, today
   8 placed and 5 refused";
 - where a user would **see it** (a panel, a lint rule, a badge), not only a
@@ -69,13 +83,18 @@ a user notices (for example, a count badge on every sheet that reaches 0).
   makes a nice first PR for someone else.
 - **Review, don't duplicate.** If someone already has a PR on a hop, review
   theirs. If a reporter already has the fix, hand them the claim.
-- **No decision asks.** Pick the stronger option, build it, and let the PR
-  carry its own evidence: tests, before/after numbers, a reproduction.
+- **No decision asks on reversible choices.** Pick the stronger option, build
+  it, and let the PR carry its own evidence: tests, before/after numbers, a
+  reproduction. For choices that are hard to undo (a file format, a schema, a
+  default users will see), pick the conservative option and say why in the PR.
 - **Prove "no regressions".** When a fix moves things around, add a test that
   the new behaviour is a superset of the old (nothing that used to work got
   dropped).
 - **Label every number.** Say whether it was ran, sampled, or is a design
   target.
+
+- **Say how it fails.** Name two or three ways the score could lie, or the
+  movement could collide with other work. Put them in the strategy doc.
 
 ## 5. The strategy doc
 

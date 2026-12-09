@@ -9,7 +9,7 @@ Give your coding agent a way to plan contribution work as **one idea, one measur
 ## Install
 
 - **Claude Code:** copy this `movement/` folder to `~/.claude/skills/` (or `.claude/skills/` in a repo). Then ask: "plan a movement for this repo" or `/movement`.
-- **Codex and other agents:** put the folder in the repo and add one line to `AGENTS.md`: "When planning contribution work, follow movement/SKILL.md."
+- **Codex, Gemini and other agents:** put the folder in the repo and add one line to `AGENTS.md`: "When planning contribution work, follow movement/SKILL.md."
 
 ## Try it
 
