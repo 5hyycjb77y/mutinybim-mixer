@@ -2,7 +2,7 @@
 
 Give your coding agent a way to plan contribution work as **one idea, one measured score, and a short run of small PRs**, instead of one-off PRs. The score lands first, as a test; each PR after it lowers a number the score holds.
 
-- `SKILL.md`: the method (host rules first, find the thread, build and land the score, plan the hops, rules of play).
+- `SKILL.md`: the method (host rules first, find the thread, build and land the score, plan the hops, rules of play, rebuilding a stale branch in slices).
 - `TEMPLATE.md`: the strategy doc your agent fills in.
 - `EXAMPLE-PRINT-PROOF.md`: a real one, MutinyBIM's Print Proof (9 Dec 2026), filled in from the template.
 

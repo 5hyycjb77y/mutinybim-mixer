@@ -108,6 +108,16 @@ missing features or other people's lanes, the target is the rest, not 0.
   repo's claim limit, when it starts.
 - **Respect the PR cap.** Keep prep on your fork. Keep one queue across all
   your movements, in one place, and point each strategy doc at it.
+- **Nothing gets built that won't land.** Every branch in the queue has a
+  landing slot, the thing it waits on, and what it still needs before it goes
+  up. A branch with no slot doesn't start. Work that is never meant for main
+  (demos, experiments) is listed as such, so nobody mistakes it for stranded
+  work. With several agents, this list is what keeps them from building beside
+  each other.
+- **Read the live PR before you fix it.** Fetch, then read the PR's current
+  head and its open review threads before applying a fix. Another seat may
+  already have pushed one, and a fix written on a stale tip is wasted.
+  Resolve a thread only with evidence from the exact head that fixes it.
 - **Shared numbers have one owner.** If two movements count the same finding,
   name the owner in both docs. The other movement reads that number and
   doesn't write it.
@@ -115,6 +125,11 @@ missing features or other people's lanes, the target is the rest, not 0.
   makes a nice first PR for someone else.
 - **Review, don't duplicate.** If someone already has a PR on a hop, review
   theirs. If a reporter already has the fix, hand them the claim.
+- **Building with a collaborator.** Keep the contract in one issue thread.
+  Before anyone changes a schema, write a short map there: what the code
+  already stores, what the new work needs, and what is missing. Give the
+  collaborator a first piece that needs no schema change, on top of something
+  already landed or in review.
 - **Decisions.** Follow the repo's contribution rules first. Where they ask for
   an issue before a change, the issue is hop zero: say what you'll build, then
   start. Don't wait for an answer on choices you can undo. Never skip the issue
@@ -129,7 +144,16 @@ missing features or other people's lanes, the target is the rest, not 0.
 - **Say how it fails.** Name two or three ways the score could lie, or the
   movement could collide with other work. Put them in the strategy doc.
 
-## 5. The strategy doc and the score log
+## 5. A big branch that went stale: rebuild it in slices
+
+If a long-running branch conflicts with main, don't rebase all of it. Find the
+earliest step that stands on its own, take the code as it was at that step, and
+port it onto current main. Bring forward only the later fixes that apply to
+that step. Each later step becomes its own slice and PR, on top of the one
+before. Check first which later commits touched the step's own files; often it
+is very few.
+
+## 6. The strategy doc and the score log
 
 Use `TEMPLATE.md` next to this file. Keep it in the repo or fork as
 `STRATEGY-<NAME>-<DATE>.md`, and edit it in place; never append a new copy.
